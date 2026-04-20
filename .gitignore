@@ -1,0 +1,13 @@
+# Secrets
+config.json
+
+# Runtime artifacts
+__pycache__/
+*.py[cod]
+cache/
+logs/
+reports/
+
+# IDE
+.vscode/
+.idea/
